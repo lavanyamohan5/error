@@ -23,4 +23,4 @@ The page shows a custom "Page Not Found" design with a friendly illustration.
 
 Clone this repository:
    ```bash
-   git clone https://github.com/lavanyamohan5/error.git
+ git clone https://github.com/lavanyamohan5/error.git
